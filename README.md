@@ -1,95 +1,27 @@
 # Mvendaga Ukor
 
-**AI/ML Engineer | Senior Full-Stack Developer**
+**Senior Full-Stack Software Engineer ? AI Engineer**
 
----
+I?ve spent 12+ years building software for healthcare, education and enterprise teams. I work across the stack, from database design and backend APIs to the interfaces people use every day.
 
-## Professional Summary
+My AI work focuses on three questions. How can users check an answer against a document? When should a model call a tool? Which parts of a workflow can run locally?
 
-Senior Software Engineer with 12+ years of experience building scalable web applications, backend services, APIs, and enterprise systems across healthcare, education, and enterprise environments. Strong experience in system architecture, databases, CI/CD, Docker, and AI-enabled solutions, with leadership in cross-functional delivery and end-to-end implementation.
+## Selected projects
 
-## Core Expertise
+| Project | What to look for |
+| --- | --- |
+| [CoolGirls AI Assistant](https://github.com/stevevendaga/coolgirls-ai) | How a Next.js interface and FastAPI backend deliver health education with document retrieval and response safeguards. |
+| [Ask Our Docs](https://github.com/stevevendaga/ask-our-docs-rag-assistant) | How Markdown documents become searchable passages and how citations let engineers check an answer. |
+| [Multimodal Flight Assistant](https://github.com/stevevendaga/multimodal-flight-assistant) | How a Python tool looks up fares in SQLite and Gradio presents the answer alongside speech and destination artwork. |
+| [Meeting Audio to Minutes](https://github.com/stevevendaga/meeting-audio-to-minutes) | How local Whisper and hosted transcription compare, and how a quantized Llama model turns a transcript into draft action items. |
+| [Voice Agent Workflow](https://github.com/stevevendaga/elevenLabs-n8n-voice-agent-workflow) | How an n8n webhook connects an ElevenLabs voice agent to a language model and returns the response. |
 
-**AI & Machine Learning**
-- Large Language Model (LLM) engineering and deployment
-- Retrieval-Augmented Generation (RAG) systems
-- LangChain framework and integration patterns
-- Agentic AI
-- Agents Workflows
-- AI-powered assistant development
+## Engineering toolkit
 
-**Backend Development**
-- Enterprise API design and implementation
-- RESTful and modern API architecture
-- Laravel framework specialization
-- Database design and optimization
-- Data management systems
+- **AI and retrieval** ? Python, LangChain, Hugging Face, OpenAI, Ollama, Chroma and Pinecone
+- **Applications and APIs** ? PHP, Laravel, FastAPI, TypeScript, React and Next.js
+- **Delivery and integration** ? Docker, CI/CD, REST APIs, relational databases and n8n
 
-**Full-Stack Solutions**
-- React frontend integration with backend APIs
-- End-to-end application architecture
-- CRUD operations and data workflows
-- TypeScript for type-safe development
+## Work with me
 
-## Technical Stack
-
-| Category | Technologies |
-|----------|---------------|
-| **Languages** | Python, PHP, JavaScript, TypeScript |
-| **Frameworks** | Laravel, React, Next.js, FastAPI, LangChain |
-| **Data Science** | Jupyter Notebook, ML tools, Data processing |
-| **Architecture** | RESTful APIs, Microservices, System Design |
-| **Databases** | Relational databases, Data management, Vector Databases (Superbase, Pinecone, ChromaDB) |
-
-## Featured Projects
-
-### 🤖 [LLM Engineering](https://github.com/stevevendaga/llm-engineering)
-Comprehensive exploration of large language model applications, including RAG implementations, semantic search, and AI assistant architecture. Advanced techniques for integrating LLMs into production systems.
-
-### 🧠 [CoolGirls AI Assistant](https://github.com/stevevendaga/coolgirls-ai)
-An innovative assistant platform using Next.js and FastAPI, providing personalized assistance and information on sexual and reproductive health using an advanced RAG system and safety filters.
-
-### 📚 [Ask Our Docs RAG Assistant](https://github.com/stevevendaga/ask-our-docs-rag-assistant)
-A Retrieval-Augmented Generation (RAG) powered Q&A bot that helps engineers find information within technical documentation by answering questions based only on provided documents.
-
-### ⚙️ Automation & AI Agents
-A collection of impactful workflow automation and agentic solutions:
-- **[elevenLabs-n8n-voice-agent-workflow](https://github.com/stevevendaga/elevenLabs-n8n-voice-agent-workflow)**
-- **[n8n-workflow-rag-chatbot-from-pinecone](https://github.com/stevevendaga/n8n-workflow-rag-chatbot-from-pinecone)**
-- **[n8n-Email-Classification-and-Auto-Reply](https://github.com/stevevendaga/n8n-Email-Classification-and-Auto-Reply)**
-- **[mcp-server-and-mcp-host-in-n8n](https://github.com/stevevendaga/mcp-server-and-mcp-host-in-n8n)**
-- **[Big-Telegram-Agent-that-can-talk](https://github.com/stevevendaga/Big-Telegram-Agent-that-can-talk)**
-- **[mcp-for-claude-desktop](https://github.com/stevevendaga/mcp-for-claude-desktop)**
-
-## Professional Interests
-
-- Designing scalable backend systems for enterprise applications
-- Implementing production-grade AI/ML solutions
-- Building type-safe, maintainable full-stack applications
-- Best practices in API design and software architecture
-- Open-source contributions in AI and web development
-
-## Approach & Values
-
-- **Code Quality**: Clean, maintainable, and well-documented code
-- **Scalability**: Building systems designed for growth
-- **Innovation**: Staying current with emerging technologies
-- **Collaboration**: Contributing to the developer community
-
----
-
-## 📊 GitHub Statistics
-
-Actively maintaining projects across multiple domains including AI engineering, backend development, and full-stack applications.
-
----
-
-## 📧 Professional Inquiries
-
-Open to discussing collaboration opportunities, technical consulting, and innovative projects.
-
-**GitHub**: [@stevevendaga](https://github.com/stevevendaga)
-
----
-
-*Full-stack developer passionate about leveraging technology to solve complex problems.*
+I?m open to technical consulting and collaboration on full-stack applications, document search and AI workflow integration. You can find my work at [@stevevendaga](https://github.com/stevevendaga).
